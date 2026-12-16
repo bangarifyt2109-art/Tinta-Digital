@@ -65,7 +65,7 @@ fetch("data/katalog.json")
   });
 function tampilkan(){
   const katalog = document.getElementById("katalog");
-  const nomorWA = "628";
+  const nomorWA = "6281266801994";
 
   katalog.innerHTML = "";
 
